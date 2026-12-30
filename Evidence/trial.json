@@ -1,0 +1,41 @@
+{
+  "blender": "4.5.3 LTS",
+  "meshes": 259,
+  "materials": 9,
+  "constraints": 0,
+  "modifiers": {
+    "CLOTH": 1,
+    "SUBSURF": 2,
+    "BEVEL": 217,
+    "WEIGHTED_NORMAL": 217,
+    "SOLIDIFY": 1
+  },
+  "unpacked": [],
+  "missing": [],
+  "cameras": [
+    "Portrait",
+    "Film"
+  ],
+  "rigs": 0,
+  "actions": 1,
+  "procedural_noise": 1,
+  "pinned_vertices": 16,
+  "pressure_scale": 760.0,
+  "quality_steps": 12,
+  "retained_stack": [
+    "CLOTH",
+    "SUBSURF"
+  ],
+  "normal": {
+    "growth": 2.4619217587921582,
+    "rest_m3": 0.0457118088789119,
+    "end_m3": 0.11253889691274178,
+    "settling_range": 9.610353135483019e-07,
+    "max_frame_delta": 0.012993016668225084,
+    "peak_pin_m": 0.0,
+    "min_z": 0.5430000424385071,
+    "max_z": 1.1383326053619385,
+    "radius": 0.3050342595931394,
+    "rise": 0.09597563743591309
+  }
+}

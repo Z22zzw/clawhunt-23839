@@ -1,0 +1,32 @@
+{
+  "status": "INTEGRITY_CHECKED_PENDING_INDEPENDENT_REVIEW",
+  "order": "23839",
+  "zip_sha256": "65553f99005d99b01974006d54feb5d442630c0136e4a859ae5716e057444187",
+  "model": "Tide.blend",
+  "model_sha256": "b02bd21eaf1741df98fdf0efcebb7e18336de8d3825b400d447cc96c9179bf8a",
+  "images": {
+    "Evidence/01-rest.png": {
+      "wh": [
+        1600,
+        1600
+      ],
+      "sha256": "a666dcb4f361b5efb0713a732fdc3256a86c8d2c0637f19440c2e28330d26b08"
+    },
+    "Evidence/02-inflating.png": {
+      "wh": [
+        1600,
+        1600
+      ],
+      "sha256": "2a53839599de7965f6974f334acc2eca1efeec6472de6c9cff9755fd3417d710"
+    },
+    "Evidence/03-full.png": {
+      "wh": [
+        1600,
+        1600
+      ],
+      "sha256": "8e8aaf0418c46ce011144e399e5928023eadd44426747f25aa125f67dbf1b6fe"
+    }
+  },
+  "gpu": "Tesla T4, 14913, 580.82.07",
+  "video": "Evidence/Inflation.mp4"
+}

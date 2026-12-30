@@ -1,0 +1,28 @@
+{
+  "order": "23839",
+  "label": "Tide",
+  "stage": "Rendered on Colab; pending visual and rights review",
+  "archive": "Packages\\23839-Tide-T4-review.zip",
+  "zip_sha256": "65553f99005d99b01974006d54feb5d442630c0136e4a859ae5716e057444187",
+  "result_directory": "23839\\T4-65553f9900",
+  "raw_manifest": "23839\\T4-65553f9900\\Delivery.json",
+  "gpu": "Tesla T4",
+  "peak_utilization_pct": 99,
+  "driver": "580.82.07",
+  "gpu_samples": 323,
+  "files_verified": 35,
+  "source_entries_rebuilt_in_replay_notebook": [
+    "23839/Source.json",
+    "23839/Original.md",
+    "23839/RIGHTS.md",
+    "23839/AC.md",
+    "common/bootstrap.py",
+    "common/studio.py",
+    "common/execute.py",
+    "common/runner.py",
+    "23839/generate.py",
+    "23839/accept.py"
+  ],
+  "notebook_sha256": "5afb98e38c290cf356637159b35646f72617f22274c67ff3d2c16f507a5260e7",
+  "render_source_note": "Use -Replay.ipynb or sources within the verified package. The original input notebook is preserved in work as a preflight reference only."
+}
